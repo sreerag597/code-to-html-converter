@@ -1,0 +1,63 @@
+body {
+    background: #0c0000;
+    color: #d4d4d4;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 16px;
+    margin: 0;
+}
+
+pre {
+    white-space: pre-wrap;
+    margin: 0;
+}
+
+/* #include */ 
+.preprocessor {
+    color: #c586c0;
+}
+
+/* <stdio.h> */
+.headerfile {
+    color: #ce9178;   /* orange */
+}
+
+/* keywords: int, return */
+.keyword {
+    color: #569cd6;   /* blue */
+}
+
+/* functions: main, printf */
+.function {
+    color: #dcdcaa;   /* light yellow */
+}
+
+/* strings */
+.string {
+    color: #ce9178;   /* orange */
+}
+
+/* comments */
+.comment {
+    color: #6a9955;   /* green */
+}
+
+/* numbers (2,3,0) */
+.number {
+    color: #b5cea8;   /* mint green */
+}
+
+/* %d */
+.format {
+    color: #4fc1ff;
+    font-weight: bold;
+}
+
+/* normal parentheses/braces */
+.symbol {
+    color: #d7ba7d;   /* dark yellow */
+}
+
+/* parentheses after printf(...) */
+.funsymbol {
+    color: #c586c0;   /* purple */
+}
